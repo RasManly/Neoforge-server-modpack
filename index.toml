@@ -365,6 +365,11 @@ hash = "f92e7a06645e41ea1934dc420eb2772edb1708c0d71cb427baef8cf753acb934"
 metafile = true
 
 [[files]]
+file = "mods/custom-nether-portal.pw.toml"
+hash = "396b0fc89465ea541f1fea296e282456cf56fc2438bf9032d503f38b43f78599"
+metafile = true
+
+[[files]]
 file = "mods/disable-double-tap-to-sprint.pw.toml"
 hash = "84d915cd54f21472d1eacde05696ef05821478249de1a056ac7197c561539ae6"
 metafile = true
@@ -507,6 +512,11 @@ metafile = true
 [[files]]
 file = "mods/irisshaders.pw.toml"
 hash = "352bbd56bffa7bb7af6e16ae0e745db85e2d7e9e0ea6037ff866149f6e6e08b8"
+metafile = true
+
+[[files]]
+file = "mods/items-displayed-forge.pw.toml"
+hash = "dd18a83618d87de69fa341e775e58f3e7df6452eb657ae9f95125461c1eb0a3c"
 metafile = true
 
 [[files]]
