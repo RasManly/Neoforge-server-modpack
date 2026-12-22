@@ -60,6 +60,11 @@ hash = "38bddea8d550568799dd7f208c0bbe10280de3e456016a0d59aa20de112a2345"
 metafile = true
 
 [[files]]
+file = "mods/azimuth-api.pw.toml"
+hash = "b57781f292afbad67aa4dddaa6a13f170301a488bd9d3e93d82158381fe98349"
+metafile = true
+
+[[files]]
 file = "mods/baguettelib.pw.toml"
 hash = "70ba204a68829b442abdf1e97561e8512d6e6dba2fc916bdbdd9ac2b1845dba6"
 metafile = true
@@ -385,6 +390,11 @@ hash = "77ce980e3169f6c78eb43e845b5b131b042b88699fd88e7aa111c121fe0be15f"
 metafile = true
 
 [[files]]
+file = "mods/dragonlib.pw.toml"
+hash = "758a518d73020e87a9faae07ba020ecee8340c36db27dce20f9c382f7ac3ac80"
+metafile = true
+
+[[files]]
 file = "mods/drive-by-sable.pw.toml"
 hash = "7fc4054ed47d947059efc7b98d57f812e0727346166f6966db76387ce7823d4c"
 metafile = true
@@ -590,6 +600,11 @@ hash = "ed2fb750e3b70e31756408d1d6b6007c6fb39e80091cbaa0e60117a434821473"
 metafile = true
 
 [[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "5ebab29291cceed078968be93ba7989361549603eb786399c5670d00febc0fd5"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "aae5f33130163a15ca7fac27e56f2259ce20527aa7a0f3be323829102406953b"
 metafile = true
@@ -757,6 +772,11 @@ metafile = true
 [[files]]
 file = "mods/straw-statues.pw.toml"
 hash = "7b0fae7a23721ebea12ea8bae66caaf083c43100ac79aa56269132d6b36fc819"
+metafile = true
+
+[[files]]
+file = "mods/strut-your-stuff.pw.toml"
+hash = "be50160d9d37a186eaf955f39f22a4e1a3d76fb4e61c63aaca25fd5ab2124f9e"
 metafile = true
 
 [[files]]
