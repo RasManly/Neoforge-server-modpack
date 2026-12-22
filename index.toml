@@ -205,6 +205,11 @@ hash = "cc361fceff289c58b8d40ec861209fb3808056aacaacaaa44226d42def8dc466"
 metafile = true
 
 [[files]]
+file = "mods/create-better-speed-controller.pw.toml"
+hash = "612c4801599ba483645458969d4e9e613dc11a5e259c95bb0ee440595b0ae687"
+metafile = true
+
+[[files]]
 file = "mods/create-bits-n-bobs.pw.toml"
 hash = "613a7fa70e1f16ef4325fcc01b5e383a1d4676dcf967a85be81a6b6fada5f46e"
 metafile = true
