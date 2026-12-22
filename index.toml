@@ -145,6 +145,11 @@ hash = "e51ac66f6d0e8098aaeef8cbb5cf77414c40eb3f8fc3fac2f37d4f80599780db"
 metafile = true
 
 [[files]]
+file = "mods/colorwheel.pw.toml"
+hash = "8c41ec59a14ea99db89ea187dd3b93d71007a092c446080b1b2c35bf01a1dc0a"
+metafile = true
+
+[[files]]
 file = "mods/comforts.pw.toml"
 hash = "b66c76dd9148686b0bccc5166839892b2442197504510bd9cca1306755a18ad1"
 metafile = true
@@ -522,11 +527,6 @@ metafile = true
 [[files]]
 file = "mods/inventory-sorter.pw.toml"
 hash = "01d2dc33988b6daf0fad9a63b7474832d3876455d1119d6c6e1dde9d203ad718"
-metafile = true
-
-[[files]]
-file = "mods/iris-flywheel-compat.pw.toml"
-hash = "b09dfb336204fb3b61342f4e5310ef57d9913b32bfa8d256b5225fc10f535cf0"
 metafile = true
 
 [[files]]
