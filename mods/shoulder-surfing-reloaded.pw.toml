@@ -1,13 +1,13 @@
 name = "Shoulder Surfing Reloaded"
-filename = "ShoulderSurfing-NeoForge-1.21.1-4.22.1.jar"
+filename = "ShoulderSurfing-NeoForge-1.21.1-5.4.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "19286f8b7746da7aa36d4c07fc184ddcc70627a4"
+hash = "e0ab35551e64abdabc610d3e4c0cce4d24b7ea5a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7720604
+file-id = 10252020
 project-id = 243190

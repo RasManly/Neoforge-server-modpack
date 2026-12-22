@@ -1,13 +1,13 @@
 name = "Create: Hypertubes"
-filename = "create_hypertube-0.4.0-NEOFORGE.jar"
+filename = "create_hypertube-0.6.1-NEOFORGE.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "aa5da2269d02e8bb1c1abc260af242b09ceae5ea"
+hash = "c62fb925810ab0b59488d0c43d35fc7301ffc51e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7599490
+file-id = 9702624
 project-id = 1281336

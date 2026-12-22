@@ -1,13 +1,13 @@
 name = "Create: High Seas"
-filename = "highseas-0.1.3.jar"
+filename = "highseas-0.2.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "fb0976a3c331413e0f8bb3c1a447bdda5cf0e283"
+hash = "fc917e883ac72b6834fd3addcd883767e67f43dc"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8291630
+file-id = 8741659
 project-id = 1539377

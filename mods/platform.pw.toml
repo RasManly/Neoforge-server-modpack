@@ -1,13 +1,13 @@
 name = "Platform"
-filename = "Platform-neoforge-1.21.1-1.2.11.6.2.jar"
+filename = "Platform-neoforge-1.21.1-1.4.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b33452ab3a003fb12271b5b8c51f93c1c3c5559e"
+hash = "38947983b65b08bffdcbbc347949a7bc5c6426e1"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7609671
+file-id = 9318519
 project-id = 997634

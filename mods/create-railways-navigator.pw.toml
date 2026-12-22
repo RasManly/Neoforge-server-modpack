@@ -1,13 +1,13 @@
 name = "Create Railways Navigator"
-filename = "createrailwaysnavigator-neoforge-1.21.1-beta-0.8.5.jar"
+filename = "createrailwaysnavigator-0.10.1-beta-mc1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e24db63cec8d7cb1f35c569a5ca85d03ed34de9b"
+hash = "aa3e6b60b89a29aefd0a9bb9781195f71affdbb5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7227739
+file-id = 9870420
 project-id = 935929

@@ -1,13 +1,13 @@
 name = "BaguetteLib"
-filename = "baguettelib-1.21.1-NeoForge-1.1.6.jar"
+filename = "baguettelib-1.21.1-NeoForge-2.0.9.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "dddf0f4454bf013d05d5eaa600e5a6eef555d67a"
+hash = "21634e410ea4e5139ada90354fd8a84cf1b81ac0"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7544787
+file-id = 10406611
 project-id = 1264423

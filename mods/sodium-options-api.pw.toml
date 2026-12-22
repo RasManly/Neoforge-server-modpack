@@ -1,13 +1,13 @@
 name = "Sodium/Embeddium Options API"
-filename = "sodiumoptionsapi-neoforge-1.0.10-1.21.1.jar"
+filename = "sodium_options_api-2.2.0-1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5d014d031fa77ab600e07835b032ef4dcb79b442"
+hash = "d1988c2128a189b7392a68582df21ec31bfaba75"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6100815
+file-id = 10500244
 project-id = 1103431

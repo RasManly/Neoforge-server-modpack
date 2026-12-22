@@ -1,13 +1,13 @@
 name = "Create Slice & Dice"
-filename = "sliceanddice-forge-4.2.4.jar"
+filename = "sliceanddice-4.3.4-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "13d8835813b3851d4818c59ec8f7124e4a826c14"
+hash = "bfcb12d13465caf6743f200fbd755b72705011e4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7738176
+file-id = 8929365
 project-id = 659674

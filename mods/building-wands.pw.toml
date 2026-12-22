@@ -1,13 +1,13 @@
 name = "Building Wands"
-filename = "BuildingWands-neoforge-MC1.21-2.14.jar"
+filename = "BuildingWands_3.3.4_release_neoforge_1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "15d4c4a1b240daaf040403168041adeaadbcfa52"
+hash = "8a200734915fe79a6370fa16f6bd5e1abcc32911"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7527071
+file-id = 10077969
 project-id = 363392
